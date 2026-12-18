@@ -1,0 +1,23 @@
+/* Estilo utilizado para a diagramação da página principal */
+
+header {
+    background-color: black;
+    border: 2px solid  rgb(161, 155, 155);
+}
+
+header>h3 {
+    text-align: center;
+}
+
+div {
+    border: 2px solid rgb(161, 155, 155);
+}
+
+article {
+    border: 2px solid  rgb(161, 155, 155);
+}
+
+div>img {
+    width: 200px;
+    border-radius: 10px;
+}
